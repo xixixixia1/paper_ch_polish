@@ -1,6 +1,6 @@
-# 中文学术论文写作与润色
+# 中文学术论文写作与润色 Skill
 
-这是一个面向 Codex 的中文学术写作润色插件，提供 `chinese-academic-writing-polish` skill，用于辅助修改中文论文、学位论文、研究报告、开题报告、项目申报书和文献综述。
+这是一个面向 Codex 的中文学术写作润色技能（skill），用于辅助修改中文论文、学位论文、研究报告、开题报告、项目申报书和文献综述。
 
 仓库地址：<https://github.com/xixixixia1/paper_ch_polish>
 
@@ -38,11 +38,19 @@
 这段话像不像论文语言？请指出问题并改写。
 ```
 
-## 插件结构
+## 使用方式
+
+将本仓库作为 skill 安装后，在需要中文论文润色时调用：
 
 ```text
-.codex-plugin/plugin.json
-skills/chinese-academic-writing-polish/SKILL.md
+Use $chinese-academic-writing-polish to 润色这段中文论文引言。
+```
+
+## 技能结构
+
+```text
+SKILL.md
+agents/openai.yaml
 ```
 
 ## 许可证
