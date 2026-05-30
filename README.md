@@ -1,25 +1,26 @@
-# Chinese Academic Writing Polish
+# 中文学术论文写作与润色
 
-A focused Codex plugin for polishing Chinese academic writing.
+这是一个面向 Codex 的中文学术写作润色插件，提供 `chinese-academic-writing-polish` skill，用于辅助修改中文论文、学位论文、研究报告、开题报告、项目申报书和文献综述。
 
-It provides one skill, `chinese-academic-writing-polish`, for improving Chinese academic texts such as journal papers, theses, research reports, opening reports, project proposals, literature reviews, and research plans.
+仓库地址：<https://github.com/xixixixia1/paper_ch_polish>
 
-Repository: <https://github.com/xixixixia1/paper_ch_polish>
+## 适合做什么
 
-## What It Helps With
+- 润色中文论文和学术文本
+- 优化摘要、引言、文献综述、讨论、结论等章节
+- 检查问题意识、研究问题和研究价值是否清楚
+- 梳理论证逻辑、段落结构和观点推进
+- 重构文献综述，避免只罗列作者和观点
+- 降低 AI 味、套话感、口语化和宣传腔
+- 检查术语、引用、图表编号、数字单位和格式一致性
 
-- Chinese academic language polishing
-- Problem awareness and research question diagnosis
-- Argument logic and paragraph structure review
-- Literature review restructuring
-- Reduction of AI-like, vague, promotional, or colloquial expressions
-- Terminology, citation style, figure/table reference, and format consistency checks
+## 修改原则
 
-## Principles
+本插件优先保持作者原意，不虚构数据、案例、文献、引用、观点或结论。
 
-The skill preserves the author's original meaning and does not invent data, cases, references, citations, claims, or conclusions. It focuses on accurate, concise, and disciplined academic Chinese.
+润色时以准确、简洁、严谨为第一原则，不追求辞藻华丽，也不会把中文改成翻译腔。
 
-## Example Prompts
+## 示例用法
 
 ```text
 润色这段中文论文引言。
@@ -33,13 +34,17 @@ The skill preserves the author's original meaning and does not invent data, case
 检查这段文献综述的逻辑，并给出修改版本。
 ```
 
-## Structure
+```text
+这段话像不像论文语言？请指出问题并改写。
+```
+
+## 插件结构
 
 ```text
 .codex-plugin/plugin.json
 skills/chinese-academic-writing-polish/SKILL.md
 ```
 
-## License
+## 许可证
 
 MIT
