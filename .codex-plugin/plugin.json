@@ -1,0 +1,34 @@
+{
+  "name": "chinese-academic-writing-polish",
+  "version": "0.1.0",
+  "description": "Chinese academic writing polish skill for papers, theses, reports, proposals, and literature reviews.",
+  "author": {
+    "name": "morefun"
+  },
+  "license": "MIT",
+  "keywords": [
+    "academic-writing",
+    "chinese",
+    "paper-polish",
+    "thesis",
+    "literature-review"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Chinese Academic Writing Polish",
+    "shortDescription": "Polish Chinese academic writing with logic, structure, and style checks.",
+    "longDescription": "A focused Codex skill for improving Chinese academic texts, including papers, theses, reports, proposals, literature reviews, and research plans. It diagnoses problem awareness, argument logic, academic style, terminology consistency, and formatting risks while preserving the author's original meaning.",
+    "developerName": "morefun",
+    "category": "Productivity",
+    "capabilities": [
+      "Write",
+      "Review"
+    ],
+    "defaultPrompt": [
+      "润色这段中文论文引言。",
+      "帮我降低这段文字的 AI 味。",
+      "检查这段文献综述的逻辑。"
+    ],
+    "brandColor": "#2563EB"
+  }
+}
