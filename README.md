@@ -4,6 +4,8 @@ A focused Codex plugin for polishing Chinese academic writing.
 
 It provides one skill, `chinese-academic-writing-polish`, for improving Chinese academic texts such as journal papers, theses, research reports, opening reports, project proposals, literature reviews, and research plans.
 
+Repository: <https://github.com/xixixixia1/paper_ch_polish>
+
 ## What It Helps With
 
 - Chinese academic language polishing
